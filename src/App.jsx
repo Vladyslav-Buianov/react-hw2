@@ -6,12 +6,12 @@ import './App.css'
 
 function App() {
   const name = "Vladyslav";
-  const message = "Here we go again T_T";
-  const log = "Fpss... the button gives you 1M$ if you click it ( •̀ .̫ •́ )✧ ";
+  const message = "Fpss... the button gives you 1M$ if you click it ( •̀ .̫ •́ )✧ ";
+  const money = "( •̀ .̫ •́ )✧ Here's a Money Rain!!! 💵💲💸💵💲💸💵💲💸💵💲💸💵💲"
   const [isClicked, setIsClicked] = useState(false);
 
   const handleClick = (evt) => {
-    console.log(log, evt.type);
+    console.log(money, evt.type);
     setIsClicked(true);
   };
 
@@ -22,7 +22,6 @@ function App() {
       <Button
         isClicked={isClicked}
         clickHandler={handleClick}
-        log={log}
       />
     </>
   )

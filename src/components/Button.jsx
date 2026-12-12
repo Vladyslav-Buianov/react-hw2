@@ -1,8 +1,5 @@
-function Button({ isClicked, clickHandler, log }) {
+function Button({ isClicked, clickHandler }) {
   const handleButtonClick = (evt) => {
-    if (log) {
-      console.log(log);
-    }
     if (clickHandler) {
       clickHandler(evt);
     }
