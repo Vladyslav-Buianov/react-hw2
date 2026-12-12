@@ -6,12 +6,24 @@ import './App.css'
 
 function App() {
   const name = "Vladyslav";
+  const message = "Here we go again T_T";
+  const log = "Fpss... the button gives you 1M$ if you click it ( •̀ .̫ •́ )✧ ";
   const [isClicked, setIsClicked] = useState(false);
+
+  const handleClick = (evt) => {
+    console.log(log, evt.type);
+    setIsClicked(true);
+  };
+
   return (
     <>
-      <Greetings name={name}></Greetings>
-      <Message text="Here we go again T_T"></Message>
-      <Button isClicked={isClicked}></Button>
+      <Greetings name={name} />
+      <Message text={message} />
+      <Button
+        isClicked={isClicked}
+        clickHandler={handleClick}
+        log={log}
+      />
     </>
   )
 }
